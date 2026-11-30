@@ -5,7 +5,7 @@
 > run that was current when it was written, and they are the evidence its
 > argument was made from. **The archive now holds 4,621 measured games**, and
 > the three base rates are **54.1% of 4,515** (the team with more shot attempts lost),
-> **45.6% of 4,438** (more shots on goal) and **40.0% of 4,330** (more control while the score
+> **45.6% of 4,437** (more shots on goal) and **40.0% of 4,330** (more control while the score
 > was level). The body below is left exactly as it was argued — see
 > [README.md](README.md) on why a measurement here is dated rather than updated.
 <!-- /snapshot -->
