@@ -3,7 +3,7 @@
  * other side of it.
  *
  * WHY THIS LAYER EXISTS, AND IT IS ONE SENTENCE. Over the whole archive —
- * 555,308 attempts in 4,673 games — **51.8% of shot attempts never reach the
+ * 555,434 attempts in 4,674 games — **51.8% of shot attempts never reach the
  * goalie at all, and 27.6% are blocked by a body.** A novice reading "58
  * attempts" on the scoreboard hears 58 chances; about thirty of them never got
  * there. This layer is that correction, made visible on the ice.
